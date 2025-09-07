@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galeri Kelas</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">📸 Galeri Kelas</h1>
+  </header>
+
+  <main class="container">
+    <section class="uploader">
+      <div id="dropArea" class="drop-area">
+        <input id="fileInput" type="file" accept="image/*" multiple hidden>
+        <p>Tarik & lepaskan foto di sini atau 
+           <button id="pickBtn" class="linklike">Pilih Foto</button></p>
+        <small>PNG/JPG. Maks 10MB per file.</small>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <!-- Foto akan muncul di sini -->
+    </section>
+  </main>
+
+  <template id="cardTpl">
+    <article class="card">
+      <img class="card-img" src="" alt="uploaded image">
+      <div class="card-meta">
+        <div class="meta-left">
+          <strong class="owner">Anonim</strong>
+          <time class="time">...</time>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
